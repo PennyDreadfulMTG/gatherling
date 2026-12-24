@@ -28,7 +28,7 @@
         "sentry/sdk": "^4.0",
         "ypho/scryfall": "*",
         "firebase/php-jwt": "^7.0",
-        "mustache/mustache": "^2.14",
+        "mustache/mustache": "^3.2",
         "monolog/monolog": "^3.7",
         "symfony/dom-crawler": "^7.1",
         "symfony/css-selector": "^7.1",
