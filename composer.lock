@@ -1201,16 +1201,16 @@
         },
         {
             "name": "stefangabos/zebra_pagination",
-            "version": "2.4.8",
+            "version": "2.4.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stefangabos/Zebra_Pagination.git",
-                "reference": "2067a9e395b2c9de2a1454fe0fa9cad81a1ecf46"
+                "reference": "a364ff3290337182125ce8b46411c865bd239b61"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stefangabos/Zebra_Pagination/zipball/2067a9e395b2c9de2a1454fe0fa9cad81a1ecf46",
-                "reference": "2067a9e395b2c9de2a1454fe0fa9cad81a1ecf46",
+                "url": "https://api.github.com/repos/stefangabos/Zebra_Pagination/zipball/a364ff3290337182125ce8b46411c865bd239b61",
+                "reference": "a364ff3290337182125ce8b46411c865bd239b61",
                 "shasum": ""
             },
             "require": {
@@ -1249,7 +1249,7 @@
             ],
             "support": {
                 "issues": "https://github.com/stefangabos/Zebra_Pagination/issues",
-                "source": "https://github.com/stefangabos/Zebra_Pagination/tree/2.4.8"
+                "source": "https://github.com/stefangabos/Zebra_Pagination/tree/2.4.10"
             },
             "funding": [
                 {
@@ -1257,7 +1257,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-06-19T15:28:21+00:00"
+            "time": "2026-10-20T13:31:32+00:00"
         },
         {
             "name": "symfony/css-selector",
