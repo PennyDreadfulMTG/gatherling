@@ -31,7 +31,7 @@
         "mustache/mustache": "^3.2",
         "monolog/monolog": "^3.7",
         "symfony/dom-crawler": "^7.1",
-        "symfony/css-selector": "^7.1",
+        "symfony/css-selector": "^8.2",
         "bakert/blossom-php": "^1.0",
         "stefangabos/zebra_pagination": "^2.4",
         "thecodingmachine/safe": "*"
