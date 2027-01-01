@@ -1,7 +1,7 @@
 queue_rules:
   - name: default
     merge_conditions:
-      - status-success=build
+      - check-success=build
 
 pull_request_rules:
   - name: merge approved changes
